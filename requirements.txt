@@ -1,0 +1,10 @@
+# The notebooks were run on Google Colab (Python 3.12, Optuna 4.6.0, NumPy 2.0.2).
+# Versions of the other packages are not pinned.
+pandas
+numpy
+scipy
+matplotlib
+scikit-learn
+optuna
+graphviz
+notebook
