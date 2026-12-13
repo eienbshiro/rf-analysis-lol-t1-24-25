@@ -1,4 +1,6 @@
-# Predicting Victory from Early-Game Performance: A Random Forest Analysis of T1's 2024–2025 Matches
+<p align="center"><img src="banner.svg" alt="Predicting Victory from Early-Game Performance: a Random Forest analysis of T1’s 2024–2025 matches" width="100%"></p>
+
+<p align="center"><img src="https://img.shields.io/badge/Python-Random_Forest-E2012D?style=flat-square&logo=python&logoColor=ffffff&labelColor=111111" alt="Python Random Forest"> <img src="https://img.shields.io/badge/scikit--learn-RandomizedSearchCV-E2012D?style=flat-square&logo=scikitlearn&logoColor=ffffff&labelColor=111111" alt="scikit-learn RandomizedSearchCV"> <img src="https://img.shields.io/badge/Optuna-100_trials-E2012D?style=flat-square&logo=optuna&logoColor=ffffff&labelColor=111111" alt="Optuna 100 trials"> <img src="https://img.shields.io/badge/Games-345-E2012D?style=flat-square&logoColor=ffffff&labelColor=111111" alt="Games 345"> <img src="https://img.shields.io/badge/Best_accuracy-80.77%-E2012D?style=flat-square&logoColor=ffffff&labelColor=111111" alt="Best accuracy 80.77%"></p>
 
 A Random Forest classifier that predicts the likelihood of professional League of Legends team **T1** winning a game from its statistics at the **14-minute mark**, using 345 tournament games from the 2024 and 2025 seasons. Two hyperparameter optimization strategies, **RandomizedSearchCV** and **Optuna**, are applied and compared.
 
@@ -6,16 +8,13 @@ Submitted in partial fulfilment of the requirements for CSE02 (CS Elective 2 - M
 
 **Authors:** Mikko Erron C. Briones, Althea Louise B. Ocomen, Donn Ronniel G. Salapong (ACS3) · **Professor:** Jerome Alves
 
-📄 **Full report:** [`report/Predicting_Victory_from_Early-Game_Performance_T1_RF_Analysis.pdf`](report/Predicting_Victory_from_Early-Game_Performance_T1_RF_Analysis.pdf)
+**Full report:** [`report/Predicting_Victory_from_Early-Game_Performance_T1_RF_Analysis.pdf`](report/Predicting_Victory_from_Early-Game_Performance_T1_RF_Analysis.pdf)
 
 ## Results
 
 Test set of 52 games (70% train / 15% validation / 15% test, stratified, `random_state=42`).
 
-| Tuning method | Accuracy | Precision | Recall |
-|---|---|---|---|
-| RandomizedSearchCV | 78.85% | 82.35% | 84.85% |
-| Optuna | 80.77% | 81.08% | 90.91% |
+<img src="results.svg" alt="Test set of 52 games. RandomizedSearchCV: accuracy 78.85%, precision 82.35%, recall 84.85%. Optuna: accuracy 80.77%, precision 81.08%, recall 90.91%." width="100%">
 
 - Optuna is slightly better in accuracy and recall; RandomizedSearchCV is slightly better in precision.
 - `golddiff14` and `killdiff14` are the two most influential features in both models.
@@ -71,3 +70,7 @@ Each notebook trains an untuned baseline forest, tunes the model (RandomizedSear
 - The split is random and stratified, so games from the same period and series can appear in both the training and test sets. A time-based hold-out would be a stricter test.
 - No draft, roster or patch information is included.
 - Predictions are probabilistic and cannot capture mid- or late-game comebacks.
+
+---
+
+<sub>T1 and the T1 logo are trademarks of their respective owners. This is an independent academic project and is not affiliated with or endorsed by T1.</sub>
